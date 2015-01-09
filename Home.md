@@ -5,4 +5,4 @@ We let them duke it out to see which one is THE BEST!
 
 Game Type : Poker Texas Hold'em  
 Target Platform : Windows PC x64  
-Technology : C#
+Technology : C# .NET Framework 4.5
