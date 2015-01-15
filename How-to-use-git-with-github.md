@@ -17,3 +17,6 @@ Click droit / TortoiseGit / Push... Ça va commiter le répertoire local sur le 
 Avant de commiter il ne faut pas avoir de modification local, donc il faut faire un commit (et non un push). Puis click droit / update
 
 Source: http://www.siteground.com/tutorials/git/commands.htm
+
+# Truc
+* Pour sauvegarder le username / password, il faire un click droit / TortoiseGit / Settings / Git / Credential / Sélectionner wincred
